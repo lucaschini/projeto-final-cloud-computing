@@ -9,7 +9,6 @@ Documentação no formato de artigo de conferência (layout SBC), exigida pela d
 
 ## Antes de entregar
 
-- Preencher os nomes de todos os integrantes no `\author` do `artigo.tex` (procure `TODO(grupo)`).
 - Recompilar e conferir que o PDF entregue no Canvas é igual ao impresso.
 
 ## Como compilar
